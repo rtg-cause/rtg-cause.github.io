@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Keynote Speakers | Joint Meeting 2027 | CAUSE</title>
+  <meta name="description" content="Meet the keynote speakers of the Joint Meeting of the German Research Training Groups 2027 at Schloss Dagstuhl.">
+  <style>
+    :root {
+      --dark: #17212b;
+      --blue: #245f86;
+      --blue-light: #edf4f8;
+      --orange: #e27a35;
+      --text: #27343d;
+      --muted: #66747d;
+      --border: #dce3e7;
+      --light: #f7f9fa;
+      --white: #ffffff;
+      --max-width: 1180px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--text);
+      background: var(--white);
+      line-height: 1.65;
+    }
+    a { color: var(--blue); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { width: min(92%, var(--max-width)); margin: 0 auto; }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(255,255,255,0.97);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav {
+      min-height: 82px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 30px;
+    }
+    .logo-link { display: flex; align-items: center; }
+    .cause-logo { width: 150px; height: auto; display: block; }
+    nav ul {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      list-style: none;
+    }
+    nav a { color: var(--dark); font-size: 0.88rem; font-weight: 600; }
+    nav a:hover { color: var(--blue); text-decoration: none; }
+
+    .page-hero {
+      background: linear-gradient(125deg, #17212b 0%, #234e69 55%, #2e7197 100%);
+      color: var(--white);
+      padding: 75px 0 82px;
+    }
+    .eyebrow {
+      display: inline-block;
+      margin-bottom: 18px;
+      padding: 7px 14px;
+      border: 1px solid rgba(255,255,255,0.35);
+      border-radius: 30px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+    .page-hero h1 {
+      max-width: 900px;
+      font-size: clamp(2.5rem, 5vw, 4.3rem);
+      line-height: 1.05;
+      letter-spacing: -0.04em;
+      margin-bottom: 18px;
+    }
+    .page-hero p { max-width: 760px; color: rgba(255,255,255,0.86); font-size: 1.15rem; }
+
+    main section { padding: 75px 0; }
+    .section-label {
+      color: var(--blue);
+      font-size: 0.78rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      margin-bottom: 10px;
+    }
+    .intro { max-width: 760px; margin-bottom: 42px; }
+    .intro h2 { color: var(--dark); font-size: clamp(1.9rem, 3.5vw, 2.7rem); line-height: 1.12; margin-bottom: 15px; }
+    .intro p { color: var(--muted); font-size: 1.05rem; }
+
+    .speaker-card {
+      padding: 42px;
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.04);
+    }
+    .speaker-top {
+      padding-bottom: 28px;
+      margin-bottom: 30px;
+      border-bottom: 1px solid var(--border);
+    }
+    .speaker-top h2 { color: var(--dark); font-size: clamp(1.8rem, 3vw, 2.5rem); line-height: 1.15; margin-bottom: 9px; }
+    .speaker-position { font-weight: 650; color: var(--blue); }
+    .speaker-affiliation { color: var(--muted); }
+    .talk-label {
+      color: var(--blue);
+      font-size: 0.76rem;
+      font-weight: 800;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+      margin-bottom: 9px;
+    }
+    .talk-title { color: var(--dark); font-size: clamp(1.35rem, 2.4vw, 1.85rem); line-height: 1.25; margin-bottom: 30px; }
+    .speaker-card h3 { color: var(--dark); font-size: 1.35rem; margin: 30px 0 12px; }
+    .speaker-card p { margin-bottom: 15px; }
+    .speaker-card p:last-child { margin-bottom: 0; }
+    .back-link { display: inline-block; margin-top: 32px; font-weight: 700; }
+
+    footer { padding: 38px 0 25px; background: #111a22; color: rgba(255,255,255,0.68); }
+    .footer-main { display: flex; justify-content: space-between; gap: 35px; padding-bottom: 25px; border-bottom: 1px solid rgba(255,255,255,0.12); }
+    .footer-title { color: var(--white); font-weight: 800; margin-bottom: 7px; }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 20px; }
+    .footer-links a { color: rgba(255,255,255,0.68); }
+    .footer-links a:hover { color: var(--white); }
+    .footer-bottom { display: flex; justify-content: space-between; gap: 20px; padding-top: 20px; font-size: 0.84rem; }
+
+    @media (max-width: 700px) {
+      header { position: relative; }
+      .nav { min-height: auto; padding: 18px 0; flex-direction: column; align-items: flex-start; gap: 18px; }
+      nav ul { flex-wrap: wrap; gap: 11px 18px; }
+      .cause-logo { width: 135px; }
+      .page-hero { padding: 60px 0 65px; }
+      main section { padding: 55px 0; }
+      .speaker-card { padding: 27px 22px; }
+      .footer-main, .footer-bottom { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="https://rtg-cause.github.io/" class="logo-link" aria-label="CAUSE Research Training Group">
+        <img src="assets/img/Logo_CAUSE_reduziert.png" alt="CAUSE – Research Training Group" class="cause-logo">
+      </a>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="Dagstuhl-2027.html">Overview</a></li>
+          <li><a href="Dagstuhl-2027.html#programme">Programme</a></li>
+          <li><a href="speakers.html" aria-current="page">Keynote Speakers</a></li>
+          <li><a href="Dagstuhl-2027.html#venue">Venue</a></li>
+          <li><a href="Dagstuhl-2027.html#registration">Registration</a></li>
+          <li><a href="Dagstuhl-2027.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-hero">
+    <div class="container">
+      <div class="eyebrow">Joint Meeting 2027 · 23–26 May · Schloss Dagstuhl</div>
+      <h1>Keynote Speakers</h1>
+      <p>Meet the invited speakers and discover the research topics they will share at the Joint Meeting of the German Research Training Groups.</p>
+    </div>
+  </div>
+
+  <main>
+    <section>
+      <div class="container">
+        <div class="intro">
+          <div class="section-label">Our invited speakers</div>
+          <h2>Ideas, insights and scientific exchange</h2>
+          <p>We are pleased to welcome our keynote speakers to Schloss Dagstuhl. Further speakers and talk information will be added as they are confirmed.</p>
+        </div>
+
+        <article class="speaker-card">
+          <div class="speaker-top">
+            <div class="section-label">Keynote Speaker</div>
+            <h2>Martina Maggio</h2>
+            <div class="speaker-position">Full Professor of Computer Science</div>
+            <div class="speaker-affiliation">Saarland University</div>
+            <div class="speaker-affiliation">Part-time Full Professor, Department of Automatic Control, Lund University</div>
+          </div>
+
+          <div class="talk-label">Keynote Talk</div>
+          <h3 class="talk-title">Ways to Forget a Deadline Miss: Small instead of Large Automata for Stability Verification</h3>
+
+          <h3>Abstract</h3>
+          <p>Control software on shared embedded platforms occasionally misses deadlines. Industrial practice specifies which miss patterns are tolerated using weakly-hard constraints, such as “at most m misses in any k consecutive iterations”. To decide whether the closed loop stays stable under all of these patterns, one can bound the joint spectral radius of a switched linear system. That system is constrained by an automaton that accepts exactly the admissible patterns. The bottleneck is the automaton, not the plant: the minimal acceptor has (k choose m) states, which is 44,850 states for two misses in a window of 300.</p>
+
+          <p>This talk looks at the problem from the computer science side. Any automaton whose language contains the admissible patterns gives a sound stability certificate. The question is then how much information about past misses an automaton can forget while its language stays close to the original. I will present three over-approximations, each of which abstracts the state of the minimal acceptor along a different dimension: the first over-approximation was presented at CAV 2026 and the second and third ones are ongoing results.</p>
+
+          <p>Simulation relations prove that all three are sound. For the example above, the new acceptors need only 597 and 299 states. Comparing the three languages gives some unexpected results. In general they are pairwise incomparable, and even their intersection is strictly larger than the original language. All results are machine-checked in the Lean 4 proof assistant. I will close with open questions on how the choice of acceptor affects how conservative the resulting stability bounds are.</p>
+
+          <h3>About the Speaker</h3>
+          <p>Martina Maggio is a Full Professor of Computer Science at Saarland University, where she leads the Real-Time Systems and Control chair. She also holds a part-time Full Professor appointment at the Department of Automatic Control, Lund University. Her research combines control theory, real-time systems, and software engineering to make cyber-physical systems operate reliably in the presence of timing failures such as deadline misses and sensor misalignments.</p>
+        </article>
+
+        <a class="back-link" href="Dagstuhl-2027.html">← Back to the Joint Meeting overview</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-main">
+        <div>
+          <div class="footer-title">Joint Meeting of the German Research Training Groups 2027</div>
+          <div>23–26 May 2027 · Schloss Dagstuhl</div>
+        </div>
+        <div class="footer-links">
+          <a href="https://rtg-cause.github.io/">CAUSE</a>
+          <a href="https://rtg-cause.github.io/imprint">Imprint</a>
+          <a href="https://www.dagstuhl.de/" target="_blank" rel="noopener">Schloss Dagstuhl</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>© 2027 Research Training Group CAUSE</div>
+        <div>Hamburg University of Technology (TUHH)</div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
