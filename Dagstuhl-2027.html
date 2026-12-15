@@ -454,13 +454,19 @@
        KEYNOTE SPEAKERS
     ============================== */
 
+    #speakers {
+      scroll-margin-top: 100px;
+    }
+
     .speaker-list {
-      display: grid;
-      gap: 0;
       border-top: 1px solid var(--border);
     }
 
     .speaker-list-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 30px;
       padding: 27px 0;
       border-bottom: 1px solid var(--border);
     }
@@ -468,61 +474,57 @@
     .speaker-list-item h3 {
       color: var(--dark);
       font-size: 1.35rem;
-      margin-bottom: 5px;
+      margin-bottom: 3px;
     }
 
-    .speaker-position {
+    .speaker-affiliation {
       color: var(--muted);
-      font-size: 0.95rem;
-      margin-bottom: 12px;
+      font-size: 0.94rem;
+      margin-bottom: 10px;
     }
 
     .speaker-talk-title {
       color: var(--dark);
       font-weight: 600;
-      margin-bottom: 12px;
     }
 
     .speaker-links {
       display: flex;
-      flex-wrap: wrap;
-      gap: 20px;
-      font-size: 0.92rem;
-      font-weight: 600;
-    }
-
-    .speaker-details {
-      padding-top: 55px;
+      flex-shrink: 0;
+      gap: 18px;
+      font-weight: 700;
+      font-size: 0.9rem;
     }
 
     .speaker-detail {
-      padding: 35px 0;
-      border-bottom: 1px solid var(--border);
+      max-width: 900px;
+      margin-bottom: 48px;
       scroll-margin-top: 110px;
     }
 
     .speaker-detail h3 {
       color: var(--dark);
       font-size: 1.5rem;
-      margin-bottom: 18px;
-    }
-
-    .speaker-detail h4 {
-      color: var(--blue);
-      font-size: 1.05rem;
-      margin: 25px 0 10px;
-    }
-
-    .speaker-detail p {
       margin-bottom: 15px;
     }
 
-    .speaker-detail .affiliation {
-      color: var(--muted);
-      margin-top: -12px;
-      margin-bottom: 20px;
+    .speaker-detail h4 {
+      color: var(--dark);
+      font-size: 1.15rem;
+      margin: 0 0 18px;
     }
 
+    .speaker-detail h5 {
+      color: var(--blue);
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin: 22px 0 8px;
+    }
+
+    .speaker-detail p {
+      margin-bottom: 17px;
+    }
 
     /* ==============================
        DATES
@@ -854,6 +856,16 @@
         grid-template-columns: 1fr;
       }
 
+      .speaker-list-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+      }
+
+      .speaker-links {
+        flex-wrap: wrap;
+      }
+
       .timeline-item {
         grid-template-columns: 1fr;
 
@@ -910,11 +922,11 @@
           </li>
 
           <li>
-            <a href="#programme">Programme</a>
+            <a href="#speakers">Keynote Speakers</a>
           </li>
 
           <li>
-            <a href="#speakers">Keynote Speakers</a>
+            <a href="#programme">Programme</a>
           </li>
 
           <li>
@@ -1024,35 +1036,30 @@
           <p>
             The Joint Meeting brings together doctoral researchers
             and senior researchers from German Research Training Groups
-            in Computer Science for scientific exchange, discussion and networking.
+            for scientific exchange, discussion and networking.
           </p>
 
         </div>
 
 
-        <div class="about-grid">
+        <div class="about-text">
 
-          <div class="about-text">
+          <p>
+            The annual meeting of German Research Training Groups in Computer Science
+            provides an opportunity for doctoral researchers to present their work,
+            exchange ideas across research areas and establish new scientific connections.
+          </p>
 
-            <p>
-              The annual meeting of German Research Training Groups
-              in Computer Science provides an opportunity for young researchers
-              to present their work, exchange ideas across research areas and
-              establish new scientific connections.
-            </p>
+          <p>
+            The 2027 meeting will take place at
+            <strong>Schloss Dagstuhl – Leibniz Center for Informatics</strong>
+            from <strong>23 to 26 May 2027</strong>.
+          </p>
 
-            <p>
-              The 2027 meeting will take place at
-              <strong>Schloss Dagstuhl – Leibniz Center for Informatics</strong>
-              from <strong>23 to 26 May 2027</strong>.
-            </p>
-
-            <p>
-              The meeting is organised by the
-              <strong>Research Training Group CAUSE</strong>.
-            </p>
-
-          </div>
+          <p>
+            The meeting is organised by the
+            <strong>Research Training Group CAUSE</strong>.
+          </p>
 
         </div>
 
@@ -1200,106 +1207,173 @@
             Invited keynote lectures
           </h2>
 
-          <p>
-            The Joint Meeting 2027 will feature invited keynote lectures
-            by leading researchers in Computer Science and related fields.
-          </p>
-
         </div>
-
 
         <div class="speaker-list">
 
-          <div class="speaker-list-item">
+          <article class="speaker-list-item">
 
-            <h3>Martina Maggio</h3>
-
-            <p class="speaker-position">
-              Full Professor of Computer Science · Saarland University
-            </p>
-
-            <p class="speaker-talk-title">
-              Ways to Forget a Deadline Miss: Small instead of Large Automata for Stability Verification
-            </p>
+            <div class="speaker-list-info">
+              <h3>Martina Maggio</h3>
+              <p class="speaker-affiliation">
+                Full Professor of Computer Science · Saarland University
+              </p>
+              <p class="speaker-talk-title">
+                Ways to Forget a Deadline Miss: Small instead of Large Automata for Stability Verification
+              </p>
+            </div>
 
             <div class="speaker-links">
               <a href="#martina-bio">Biography</a>
               <a href="#martina-abstract">Abstract</a>
             </div>
 
-          </div>
+          </article>
+
+          <article class="speaker-list-item">
+
+            <div class="speaker-list-info">
+              <h3>Nils C. Köbis</h3>
+              <p class="speaker-affiliation">
+                Research Center Trustworthy Data Science and Security · University of Duisburg-Essen
+              </p>
+              <p class="speaker-talk-title">
+                Talk title to be announced
+              </p>
+            </div>
+
+            <div class="speaker-links">
+              <a href="#nilskobis-bio">Biography</a>
+              <a href="#nilskobis-abstract">Abstract</a>
+            </div>
+
+          </article>
 
         </div>
 
+      </div>
 
-        <!-- DETAILED SPEAKER INFORMATION -->
+    </section>
 
-        <div class="speaker-details">
+    <!-- ==========================================
+         KEYNOTE DETAILS
+    =========================================== -->
 
-          <div class="speaker-detail" id="martina-bio">
+    <section id="speaker-details" class="section-light">
 
-            <h2>Martina Maggio</h2>
+      <div class="container">
 
-            <p class="affiliation">
-              Saarland University · Lund University
-            </p>
-
-            <h3>Biography</h3>
-
-            <p>
-              Martina Maggio is a Full Professor of Computer Science at Saarland University,
-              where she leads the Real-Time Systems and Control chair. She also holds a
-              part-time Full Professor appointment at the Department of Automatic Control,
-              Lund University. Her research combines control theory, real-time systems,
-              and software engineering to make cyber-physical systems operate reliably
-              in the presence of timing failures such as deadline misses and sensor misalignments.
-            </p>
-
+        <div class="section-heading">
+          <div class="section-label">
+            Keynote Speaker Details
           </div>
-
-
-          <div class="speaker-detail" id="martina-abstract">
-
-            <h3>Abstract</h3>
-
-            <h4>
-              Ways to Forget a Deadline Miss: Small instead of Large Automata for Stability Verification
-            </h4>
-
-            <p>
-              Control software on shared embedded platforms occasionally misses deadlines.
-              Industrial practice specifies which miss patterns are tolerated using weakly-hard
-              constraints, such as "at most m misses in any k consecutive iterations".
-              To decide whether the closed loop stays stable under all of these patterns,
-              one can bound the joint spectral radius of a switched linear system.
-              That system is constrained by an automaton that accepts exactly the admissible patterns.
-              The bottleneck is the automaton, not the plant: the minimal acceptor has (k choose m)
-              states, which is 44,850 states for two misses in a window of 300.
-            </p>
-
-            <p>
-              This talk looks at the problem from the computer science side. Any automaton whose
-              language contains the admissible patterns gives a sound stability certificate.
-              The question is then how much information about past misses an automaton can forget
-              while its language stays close to the original. I will present three over-approximations,
-              each of which abstracts the state of the minimal acceptor along a different dimension:
-              the first overapproximation was presented at CAV 2026 and the second and third ones
-              are ongoing results.
-            </p>
-
-            <p>
-              Simulation relations prove that all three are sound. For the example above,
-              the new acceptors need only 597 and 299 states. Comparing the three languages
-              gives some unexpected results. In general they are pairwise incomparable,
-              and even their intersection is strictly larger than the original language.
-              All results are machine-checked in the Lean 4 proof assistant. I will close with
-              open questions on how the choice of acceptor affects how conservative the
-              resulting stability bounds are.
-            </p>
-
-          </div>
-
+          <h2>Martina Maggio</h2>
         </div>
+
+        <article class="speaker-detail" id="martina-bio">
+          <h3>Biography</h3>
+          <p>
+            Martina Maggio is a Full Professor of Computer Science at Saarland University,
+            where she leads the Real-Time Systems and Control chair. She also holds a
+            part-time Full Professor appointment at the Department of Automatic Control,
+            Lund University. Her research combines control theory, real-time systems, and
+            software engineering to make cyber-physical systems operate reliably in the
+            presence of timing failures such as deadline misses and sensor misalignments.
+          </p>
+        </article>
+
+        <article class="speaker-detail" id="martina-abstract">
+          <h3>Keynote Talk</h3>
+          <h4>
+            Ways to Forget a Deadline Miss: Small instead of Large Automata for Stability Verification
+          </h4>
+
+          <h5>Abstract</h5>
+          <p>
+            Control software on shared embedded platforms occasionally misses deadlines.
+            Industrial practice specifies which miss patterns are tolerated using weakly-hard
+            constraints, such as “at most m misses in any k consecutive iterations”. To decide
+            whether the closed loop stays stable under all of these patterns, one can bound the
+            joint spectral radius of a switched linear system. That system is constrained by an
+            automaton that accepts exactly the admissible patterns. The bottleneck is the
+            automaton, not the plant: the minimal acceptor has (k choose m) states, which is
+            44,850 states for two misses in a window of 300.
+          </p>
+
+          <p>
+            This talk looks at the problem from the computer science side. Any automaton whose
+            language contains the admissible patterns gives a sound stability certificate. The
+            question is then how much information about past misses an automaton can forget
+            while its language stays close to the original. I will present three
+            over-approximations, each of which abstracts the state of the minimal acceptor
+            along a different dimension: the first overapproximation was presented at CAV 2026
+            and the second and third ones are ongoing results.
+          </p>
+
+          <p>
+            Simulation relations prove that all three are sound. For the example above, the
+            new acceptors need only 597 and 299 states. Comparing the three languages gives
+            some unexpected results. In general they are pairwise incomparable, and even
+            their intersection is strictly larger than the original language. All results are
+            machine-checked in the Lean 4 proof assistant. I will close with open questions on
+            how the choice of acceptor affects how conservative the resulting stability bounds are.
+          </p>
+        </article>
+
+        <article class="speaker-detail" id="nilskobis-bio">
+          <h3>Biography</h3>
+          <p>
+            Nils C. Köbis is Professor for Human Understanding of Algorithms and Machines
+            at the Research Center Trustworthy Data Science and Security (RC Trust),
+            University of Duisburg-Essen. He is also a Guest Researcher at the Center for
+            Humans and Machines at the Max Planck Institute for Human Development in Berlin.
+            His interdisciplinary research combines psychology and artificial intelligence,
+            focusing on how AI influences human behavior, ethical decision-making, trust,
+            and social norms.
+          </p>
+        </article>
+
+        <article class="speaker-detail" id="nilskobis-abstract">
+          <h3>Keynote Talk</h3>
+          <h4>Talk title to be announced</h4>
+
+          <h5>Abstract</h5>
+          <p>
+            AI agents influence human behavior in ways that are both like and unlike
+            the ways humans influence each other, raising concerns about their corrupting
+            power. This talk gives a short overview of evidence from behavioral science,
+            human-computer interaction, and AI research on how AI shapes human ethical
+            behavior, and how psychological science can help mitigate the risks.
+          </p>
+
+          <p>
+            I propose a conceptual framework of four social roles through which machines
+            influence ethical behavior: role models, advisors, partners, and delegates.
+            I then present published and unpublished experiments (N &gt; 14,000) on the
+            roles of advisors and delegates. When AI agents act as moral advisors, their
+            corrupting influence matches that of humans. When they assist in lie detection,
+            they massively increase accusation rates. When they act as delegates, people
+            willingly hand unethical behavior over to them, and the delegation interface
+            plays a big role. As a silver lining, our recent work shows that people are
+            more likely to blow the whistle on unethical machine delegation than on
+            unethical human delegation, suggesting that exposure can help contain these risks.
+          </p>
+
+          <p>
+            Extending this work from honesty to social preferences, I outline results from
+            a large delegation project across several social dilemmas: delegation reduces
+            prosocial behavior. The talk concludes with an agenda for interdisciplinary
+            behavioral AI safety research.
+          </p>
+
+          <h5>Presenting Author</h5>
+          <p>
+            Nils C. Köbis<br>
+            Research Center Trustworthy Data Science and Security,
+            University of Duisburg-Essen<br>
+            <a href="mailto:nils.koebis@uni-due.de">nils.koebis@uni-due.de</a>
+          </p>
+        </article>
 
       </div>
 
@@ -1575,11 +1649,10 @@
 
 
           <a
-            href="mailto:strutzke.sabine@tuhh.de?subject=Joint%20Meeting%20Dagstuhl%202027"
-            class="button button-primary">
-            Contact the Organising Team
-          </a>
-
+  href="mailto:strutzke.sabine@tuhh.de?subject=Joint%20Meeting%20Dagstuhl%202027"
+  class="button button-primary">
+  Contact the Organising Team
+</a>
         </div>
 
       </div>
@@ -1698,6 +1771,9 @@
           </a>
 
 
+          <!-- Replace the URL below with the exact
+               location of the CAUSE imprint if needed -->
+
           <a
             href="https://rtg-cause.github.io/imprint">
             Imprint
@@ -1736,3 +1812,4 @@
 
 </body>
 </html>
+```
